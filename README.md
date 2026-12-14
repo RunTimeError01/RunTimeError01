@@ -6,12 +6,15 @@ I'm an **iOS Developer** based in Milan. I like building apps that feel fast, cl
 
 Currently, I'm working at **DSTech**, where I focus on native iOS development: shipping new features, keeping the codebase healthy and making sure the experience stays smooth release after release.
 
+I'm also bringing **AI** into my daily workflow, using it to cut down on repetitive tasks, save time and raise the quality of what I ship.
+
 On the side, I build products end to end — from the Swift app to the backend and the web page that goes with it. Taking an idea all the way to something people can actually use is what I enjoy most.
 
 ## 🌱 Learning & Growth
 
 I'm always looking for ways to write better software. Right now my focus is on:
 
+- **AI applied to my work** — learning how to use it well to optimise my time and improve what I build
 - Getting the most out of **SwiftUI** and modern Swift concurrency
 - Designing **scalable, testable architectures** that hold up as an app grows
 - Working across the stack — **PostgreSQL**, backend logic and web — to better understand the whole product, not just the client
@@ -24,6 +27,7 @@ iOS projects with a real problem to solve and a strong attention to quality. If 
 
 - iOS development (Swift, SwiftUI, UIKit)
 - App architecture and code quality
+- AI-assisted development and how it changes the way we work
 - Building a product end to end: app, backend and web
 - Mobile UX and the small details that make an app feel right
 
